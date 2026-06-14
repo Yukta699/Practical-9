@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Responsive Webpage</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style> body{
+    font-family: Arial;
+    margin:0;
+    background-color: #eef2f3;
+}
+header{
+    background-color: #4b6cb7;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+.row{
+    display: flex;
+    flex-wrap: wrap;
+}
+.column{
+    flex: 33%;
+    padding: 20px;
+    text-align: center;
+}
+.box{
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    transition: 0.4s;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+.box:hover{
+    transform: scale(1.08);
+    background-color: #f0f8ff;
+}
+.icon{
+    font-size: 40px;
+    animation: colorChange 3s infinite;
+}
+@keyframes colorChange{
+    0%{color:#ff6b6b;}
+    50%{color:#4b6cb7;}
+    100%{color:#1dd1a1;}
+}
+@media (max-width:600px){
+    .column{
+        flex:100%;
+    }
+}
+footer{
+    background-color: #4b6cb7;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}</style>
+</head>
+<body>
+<header>
+<h1>Modern Responsive Webpage</h1>
+<p>Using Advanced CSS3 Features</p>
+</header>
+<div class="row">
+<div class="column">
+<div class="box">
+<i class="fas fa-desktop icon"></i>
+<h3>Computer</h3>
+<p>A computer is an electronic device used for processing data and performing tasks efficiently. It is widely used in education, business, and entertainment.</p>
+</div>
+</div>
+<div class="column">
+<div class="box">
+<i class="fas fa-tablet-alt icon"></i>
+<h3>Tablet</h3>
+<p>A tablet is a portable touchscreen device that combines the features of a smartphone and a computer, making it useful for reading, browsing, and multimedia.</p>
+</div>
+</div>
+<div class="column">
+<div class="box">
+<i class="fas fa-wifi icon"></i>
+<h3>Internet</h3>
+<p>The internet connects people worldwide and allows access to information, communication, and services, making it an essential part of modern life.</p>
+</div>
+</div>
+</div>
+<footer>
+<p>Responsive Webpage using CSS3</p>
+<h3>Yukta S. Bante</h3>
+<h3>CS25063</h3>
+</footer>
+</body>
+</html>
